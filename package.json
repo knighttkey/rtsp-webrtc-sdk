@@ -1,0 +1,33 @@
+{
+  "name": "@kexy4958/rtsp-webrtc-sdk",
+  "version": "1.0.4",
+  "homepage": "https://github.com/knighttkey/rtsp-webrtc-sdk",
+  "description": "A framework-agnostic WebRTC (WHEP) player core with auto-reconnect and performance monitoring.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "esbuild index.ts --bundle --minify --sourcemap --platform=browser --outfile=dist/index.js"
+  },
+  "keywords": [
+    "webrtc",
+    "whep",
+    "rtsp",
+    "player",
+    "low-latency",
+    "streaming"
+  ],
+  "author": "kexy4958",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/knighttkey/rtsp-webrtc-sdk.git"
+  }
+}
